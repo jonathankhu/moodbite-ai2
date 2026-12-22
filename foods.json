@@ -1,0 +1,1406 @@
+[
+  {
+    "name": "Braised Pork Rice",
+    "price": 60,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Scallion Pancake with Egg",
+    "price": 45,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🥞",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Oyster Vermicelli",
+    "price": 70,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      400,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Scallion Pancake",
+    "price": 45,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🥞",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      300,
+      400
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Oyster Omelet",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🦪",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      400,
+      500
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Minced Pork Rice",
+    "price": 45,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork Chop Fried Rice",
+    "price": 120,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍛",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      700,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Dumpling Soup",
+    "price": 80,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Lu Rou Fan",
+    "price": 60,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Dan Bing",
+    "price": 45,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🍳",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      300,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Mee Sua",
+    "price": 65,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      400,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Tuna Onigiri",
+    "price": 35,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🍙",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      200,
+      250
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pan Fried Bun",
+    "price": 70,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Taro Pork Rib Soup",
+    "price": 95,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Bento Box with Fried Pork Chop",
+    "price": 120,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      750,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Beef Roll Pancake",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🌯",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      580
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Fish Ball Glass Noodle Soup",
+    "price": 80,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      350,
+      480
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Taiwanese Meatball",
+    "price": 65,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Milkfish Congee",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥣",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      350,
+      420
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Tofu Pudding",
+    "price": 50,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🍮",
+    "moods": [
+      "Happy"
+    ],
+    "calories": [
+      200,
+      280
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pan-Fried Dumplings",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      550,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Cold Sesame Noodles",
+    "price": 65,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Basil Omelet Rice",
+    "price": 120,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍳",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Sichuan Mapo Tofu with Rice",
+    "price": 150,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Dan Dan Noodles",
+    "price": 110,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      700
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Popcorn Chicken Rice Bowl",
+    "price": 170,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍛",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      750,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Tofu",
+    "price": 180,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🌶️",
+    "moods": [
+      "Happy"
+    ],
+    "calories": [
+      550,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Kung Pao Chicken",
+    "price": 200,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🥘",
+    "moods": [
+      "Happy"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Cold Noodles",
+    "price": 85,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Beef Noodle Soup",
+    "price": 150,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      700,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Wontons in Chili Oil",
+    "price": 90,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Braised Minced Pork Rice with Egg",
+    "price": 60,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Vegetable and Pork Dumplings",
+    "price": 85,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Milkfish Belly Porridge",
+    "price": 120,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🥣",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork Ribs Rice",
+    "price": 110,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      650,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Steamed Vegetable Bun",
+    "price": 45,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      250,
+      320
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "price": 130,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      500,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pan-Fried Pork Bun",
+    "price": 60,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Three Cup Chicken Bento",
+    "price": 120,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Beef Roll",
+    "price": 100,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🌯",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork and Cabbage Pot Stickers",
+    "price": 85,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Minced Pork and Tofu Rice Bowl",
+    "price": 75,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      700
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Malatang",
+    "price": 180,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      600,
+      800
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Stuffed Tofu",
+    "price": 120,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍢",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      350,
+      500
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Beef Tendon Noodles",
+    "price": 100,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      700
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Instant Noodles with Egg",
+    "price": 85,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Bored",
+      "Stressed"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Kimchi Fried Rice",
+    "price": 120,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍛",
+    "moods": [
+      "Bored",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      680
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Chili Oil Wontons",
+    "price": 90,
+    "spicy": true,
+    "size": 1,
+    "emoji": "🥟",
+    "moods": [
+      "Bored",
+      "Happy"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Hot Pot Noodles",
+    "price": 130,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Bored",
+      "Stressed"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Kimchi Tofu Soup",
+    "price": 110,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Bored",
+      "Tired"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Pepper Pork Bun",
+    "price": 65,
+    "spicy": true,
+    "size": 1,
+    "emoji": "🥟",
+    "moods": [
+      "Bored",
+      "Happy"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pan-Fried Milkfish Belly with Rice",
+    "price": 140,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🐟",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pig Blood Cake Soup with Vermicelli",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      500
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Sticky Rice Tamale",
+    "price": 60,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Taiwanese Pork Rib Bento",
+    "price": 120,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Steamed Pork Dumplings",
+    "price": 140,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥟",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      500,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Minced Pork Dry Noodles",
+    "price": 70,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Taiwanese Burger",
+    "price": 65,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🍔",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Sliced Pork Thick Soup",
+    "price": 85,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥣",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      520
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Vegetable and Meat Porridge",
+    "price": 70,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      300,
+      400
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Beef Noodles",
+    "price": 180,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍜",
+    "moods": [
+      "Sad",
+      "Stressed"
+    ],
+    "calories": [
+      750,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mapo Tofu Rice Bowl",
+    "price": 120,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍛",
+    "moods": [
+      "Sad",
+      "Tired"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Squid Thick Soup with Noodles",
+    "price": 85,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🦑",
+    "moods": [
+      "Stressed",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      500
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork Chop Bento with Side Vegetables",
+    "price": 120,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍱",
+    "moods": [
+      "Stressed",
+      "Bored"
+    ],
+    "calories": [
+      700,
+      850
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Savory Soy Milk with Deep-Fried Dough Stick",
+    "price": 60,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥣",
+    "moods": [
+      "Stressed",
+      "Happy"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Laoganma Fried Rice",
+    "price": 95,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Thai Basil Minced Pork with Rice",
+    "price": 110,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍛",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      650,
+      800
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Dry Pot Noodles",
+    "price": 84,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      700,
+      850
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Squid Thick Soup",
+    "price": 75,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥣",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      350,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Fried Chicken Steak",
+    "price": 95,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍗",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      700
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Steamed Sticky Rice with Mushroom",
+    "price": 60,
+    "spicy": false,
+    "size": 1,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      300,
+      400
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Beef Hot Pot",
+    "price": 190,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Stressed"
+    ],
+    "calories": [
+      650,
+      850
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Kung Pao Chicken Rice",
+    "price": 150,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍛",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Mala Dry Pot",
+    "price": 210,
+    "spicy": true,
+    "size": 3,
+    "emoji": "🥘",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      700,
+      900
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Braised Bamboo Shoot Rice",
+    "price": 80,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍚",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      450,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Taro Rice Noodle Soup",
+    "price": 95,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍜",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      500
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Deep Fried Pork Rib Rice",
+    "price": 130,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍱",
+    "moods": [
+      "Happy"
+    ],
+    "calories": [
+      700,
+      850
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Braised Tofu Rice",
+    "price": 80,
+    "spicy": false,
+    "size": 2,
+    "emoji": "ἵA",
+    "moods": [
+      "Stressed",
+      "Tired"
+    ],
+    "calories": [
+      550,
+      650
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork Rib Noodles",
+    "price": 95,
+    "spicy": false,
+    "size": 3,
+    "emoji": "ἵC",
+    "moods": [
+      "Stressed",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      720
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Chicken Rice with Egg",
+    "price": 90,
+    "spicy": false,
+    "size": 2,
+    "emoji": "ἵ7",
+    "moods": [
+      "Stressed",
+      "Happy"
+    ],
+    "calories": [
+      500,
+      600
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Braised Eggplant with Basil",
+    "price": 85,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍆",
+    "moods": [
+      "Stressed",
+      "Tired"
+    ],
+    "calories": [
+      300,
+      450
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Bitter Melon Pork Rib Soup",
+    "price": 95,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🥣",
+    "moods": [
+      "Stressed",
+      "Bored"
+    ],
+    "calories": [
+      250,
+      400
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Garlic Soy Glazed Chicken Cutlet",
+    "price": 90,
+    "spicy": false,
+    "size": 3,
+    "emoji": "🍗",
+    "moods": [
+      "Stressed",
+      "Happy"
+    ],
+    "calories": [
+      500,
+      700
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Dan Zai Noodles",
+    "price": 90,
+    "spicy": true,
+    "size": 1,
+    "emoji": "🍜",
+    "moods": [
+      "Bored",
+      "Tired"
+    ],
+    "calories": [
+      400,
+      550
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Spicy Beef Rice Bowl",
+    "price": 120,
+    "spicy": true,
+    "size": 2,
+    "emoji": "🍛",
+    "moods": [
+      "Bored",
+      "Happy"
+    ],
+    "calories": [
+      650,
+      850
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Iron Egg Bento",
+    "price": 110,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Three Cup Chicken Rice",
+    "price": 130,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍲",
+    "moods": [
+      "Happy",
+      "Tired"
+    ],
+    "calories": [
+      650,
+      800
+    ],
+    "source": "AI estimate"
+  },
+  {
+    "name": "Pork Chop Bento",
+    "price": 110,
+    "spicy": false,
+    "size": 2,
+    "emoji": "🍱",
+    "moods": [
+      "Happy",
+      "Bored"
+    ],
+    "calories": [
+      600,
+      750
+    ],
+    "source": "AI estimate"
+  }
+]
